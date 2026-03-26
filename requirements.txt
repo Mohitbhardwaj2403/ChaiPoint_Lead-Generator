@@ -1,0 +1,39 @@
+# ============================================================
+# Chai Point Lead Generation System — Requirements v3
+# ============================================================
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ── AI / LangChain ──────────────────────────────────────────
+langchain==0.2.0
+langchain-openai==0.1.7          # OpenAI GPT-4o via LangChain
+langchain-anthropic==0.1.11      # Claude fallback
+openai==1.30.1                   # OpenAI SDK
+anthropic==0.26.0                # Anthropic SDK
+
+# ── Live Data APIs ───────────────────────────────────────────
+google-search-results==2.4.2     # SerpAPI (Google Maps + Search)
+requests==2.31.0                 # Apollo.io + Hunter.io HTTP calls
+
+# ── Data & Validation ────────────────────────────────────────
+pydantic==2.7.1
+pandas==2.2.2
+numpy==1.26.4
+
+# ── Database ─────────────────────────────────────────────────
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# ── Dashboard ────────────────────────────────────────────────
+streamlit==1.35.0
+plotly==5.22.0
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv==1.0.1
+tenacity==8.3.0
+rich==13.7.1
+
+# ── Testing ───────────────────────────────────────────────────
+pytest==8.2.0
